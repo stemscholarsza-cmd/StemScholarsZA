@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEM Scholars SA | Grade 10-12 Tutoring</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="logo">STEM Scholars <span>SA</span></div>
+        <button class="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </span>
+        </button>
+        <div id="nav-menu">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#subjects">Subjects</a></li>
+                <li><a href="#">Tutors</a></li>
+                <li><button class="cta-nav">Join Now</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Master Your Future in <span class="highlight">STEM</span></h1>
+        <p>Expert Mathematics & Physical Science tutoring tailored for Grade 10-12 learners in South Africa.</p>
+        <div class="hero-btns">
+            <a href="#subjects" class="btn-primary">View Subjects</a>
+            <a href="#" class="btn-secondary">Book a Session</a>
+        </div>
+    </header>
+
+    <section id="subjects" class="subjects">
+        <h2>Our Core Subjects</h2>
+        <div class="card-container">
+            <div class="card">
+                <div class="icon">➗</div>
+                <h3>Mathematics</h3>
+                <p>From Algebra to Calculus. We make the complex simple.</p>
+                <span>Grades 10 - 12</span>
+            </div>
+            <div class="card">
+                <div class="icon">🔬</div>
+                <h3>Physical Science</h3>
+                <p>Physics & Chemistry simplified with practical examples.</p>
+                <span>Grades 10 - 12</span>
+            </div>
+            <div class="card">
+                <div class="icon">🧬</div>
+                <h3>Life Science</h3>
+                <p>Biology topics taught with practical insights and exam preparation.</p>
+                <span>Grades 10 - 12</span>
+            </div>
+        </div>
+    </section>
+    <div id="bookingModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h2>Book a STEM Session</h2>
+        <p>Fill in your details and we'll contact you within 24 hours.</p>
+        <form id="bookingForm">
+            <input type="text" placeholder="Student Name" required>
+            <select id="subject-select">
+                <option value="maths">Mathematics</option>
+                <option value="science">Physical Science</option>
+                <option value="life-science">Life Science</option>
+            </select>
+            <select id="grade-select">
+                <option value="10">Grade 10</option>
+                <option value="11">Grade 11</option>
+                <option value="12">Grade 12</option>
+            </select>
+            <button type="submit" class="btn-primary">Confirm Interest</button>
+        </form>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2026 STEM Scholars SA. All rights reserved.</p>
+        <div class="social-media">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+                <a href="https://www.facebook.com/share/1BD374RYUD/" target="_blank" class="social-link facebook">
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="14">f</text>
+                    </svg>
+                    Facebook
+                </a>
+                <a href="https://www.tiktok.com/@stemscholarsza?is_from_webapp=1&sender_device=pc" target="_blank" class="social-link tiktok">
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="14">♪</text>
+                    </svg>
+                    TikTok
+                </a>
+                <a href="https://www.youtube.com/channel/UCoG6yPPvSYChH4PjCoHqP-g" target="_blank" class="social-link youtube">
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <rect x="2" y="5" width="20" height="14" rx="3" ry="3" fill="none" stroke="currentColor" stroke-width="1.4"></rect>
+                        <polygon points="10,8 16,12 10,16" fill="currentColor"></polygon>
+                    </svg>
+                    YouTube
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
